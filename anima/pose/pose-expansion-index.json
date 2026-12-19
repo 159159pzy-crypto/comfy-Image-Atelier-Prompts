@@ -1,0 +1,191 @@
+{
+  "name": "pose_anima_tags_expansion_v1",
+  "section": "pose",
+  "model": "anima-base-v1.0",
+  "import_bundle_name": "pose_anima_tags_expansion_v1",
+  "total": 634,
+  "all_in_one": {
+    "file": "pose-expansion-all-634.json",
+    "count": 634
+  },
+  "levels": [
+    {
+      "tier": 1,
+      "label": "1级 全年齢",
+      "rating": "safe",
+      "file": "pose-level1-1级-131.json",
+      "count": 131,
+      "families": {
+        "standing": 21,
+        "sitting": 17,
+        "kneeling": 12,
+        "squatting": 8,
+        "lying": 15,
+        "all_fours": 8,
+        "dynamic": 13,
+        "leaning": 10,
+        "arms": 9,
+        "detail": 10,
+        "foot": 8
+      },
+      "angles": {
+        "from side": 31,
+        "straight-on": 10,
+        "from above": 32,
+        "from below": 19,
+        "pov": 4,
+        "from behind": 17,
+        "profile": 6,
+        "dutch angle": 6,
+        "foreshortening": 4,
+        "fisheye": 1,
+        "from outside": 1
+      }
+    },
+    {
+      "tier": 2,
+      "label": "2级 R-15",
+      "rating": "sensitive",
+      "file": "pose-level2-2级-124.json",
+      "count": 124,
+      "families": {
+        "standing": 18,
+        "sitting": 16,
+        "kneeling": 12,
+        "squatting": 9,
+        "lying": 15,
+        "all_fours": 10,
+        "leaning": 12,
+        "arms": 8,
+        "detail": 8,
+        "dynamic": 5,
+        "foot": 6,
+        "yuri": 5
+      },
+      "angles": {
+        "profile": 7,
+        "straight-on": 9,
+        "from below": 21,
+        "from above": 32,
+        "from behind": 17,
+        "from side": 25,
+        "pov": 3,
+        "dutch angle": 6,
+        "foreshortening": 2,
+        "fisheye": 1,
+        "from outside": 1
+      }
+    },
+    {
+      "tier": 3,
+      "label": "3级 R-18(軟派)",
+      "rating": "nsfw",
+      "file": "pose-level3-3级-123.json",
+      "count": 123,
+      "families": {
+        "standing": 16,
+        "sitting": 16,
+        "kneeling": 14,
+        "squatting": 8,
+        "all_fours": 14,
+        "lying": 16,
+        "leaning": 10,
+        "detail": 8,
+        "dynamic": 6,
+        "arms": 4,
+        "foot": 6,
+        "yuri": 5
+      },
+      "angles": {
+        "from side": 29,
+        "from behind": 18,
+        "from below": 18,
+        "from above": 33,
+        "straight-on": 8,
+        "dutch angle": 7,
+        "profile": 4,
+        "foreshortening": 2,
+        "pov": 2,
+        "fisheye": 1,
+        "from outside": 1
+      }
+    },
+    {
+      "tier": 4,
+      "label": "4级 R-18",
+      "rating": "explicit",
+      "file": "pose-level4-4级-130.json",
+      "count": 130,
+      "families": {
+        "masturbation": 34,
+        "missionary": 14,
+        "behind": 16,
+        "riding": 14,
+        "standing": 10,
+        "oral": 14,
+        "yuri": 16,
+        "extreme": 4,
+        "footjob": 8
+      },
+      "angles": {
+        "from above": 35,
+        "from side": 31,
+        "dutch angle": 9,
+        "from behind": 16,
+        "straight-on": 4,
+        "from below": 23,
+        "profile": 4,
+        "foreshortening": 3,
+        "pov": 3,
+        "from outside": 1,
+        "fisheye": 1
+      }
+    },
+    {
+      "tier": 5,
+      "label": "5级 R-18(硬派)",
+      "rating": "explicit",
+      "file": "pose-level5-5级-126.json",
+      "count": 126,
+      "families": {
+        "mmf": 30,
+        "ffm": 24,
+        "group": 16,
+        "complex": 20,
+        "bondage": 24,
+        "footjob": 6,
+        "yuri_group": 6
+      },
+      "angles": {
+        "from side": 32,
+        "from above": 33,
+        "dutch angle": 9,
+        "from below": 17,
+        "from behind": 18,
+        "profile": 4,
+        "fisheye": 2,
+        "foreshortening": 3,
+        "straight-on": 4,
+        "pov": 2,
+        "from outside": 2
+      }
+    }
+  ],
+  "item_schema": {
+    "section": "固定 pose",
+    "title": "L{级}-{序号} {中文姿势名}，全库唯一",
+    "prompt": "人数 → 姿势标签 → 取景 → 视角（英文标签，逗号分隔）",
+    "subtitle": "{级别} · {姿势家族} / {视角}",
+    "groups": "[级别, 姿势家族]",
+    "categories": "[级别, 姿势家族 slug, 安全分级]",
+    "traits": "姿势标签排序 + tierN"
+  },
+  "notes": [
+    "整包导入用 pose-expansion-all-634.json；按级导入用 pose-level*-*.json",
+    "prompt 以人数/姿势/取景/视角为主，仅少量视线、闭眼、微笑等姿势相关面部标签；不含背景、服装、光影，避免与随机台的背景/服装字段打架",
+    "3-5 级条目请把质量前缀里的 safe 换成 nsfw / explicit",
+    "全部标签已对照 Danbooru 标签库校验存在，繁体/别名写法已换成规范名",
+    "视角统计按每条主视角（subtitle 末尾的视角）计数；L1-119 另带 profile 标签，未重复计入",
+    "家族统计按 categories[1] 聚合；站姿与站立位均为 standing"
+  ]
+}

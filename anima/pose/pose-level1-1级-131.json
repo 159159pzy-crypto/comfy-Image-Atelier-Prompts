@@ -1,0 +1,3340 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "section": "pose",
+      "title": "L1-001 单手叉腰侧身站定",
+      "prompt": "1girl, solo, standing, contrapposto, hand on own hip, looking to the side, full body, from side",
+      "subtitle": "1级 全年齢 · standing / from side",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "站姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "standing",
+        "safe"
+      ],
+      "traits": [
+        "contrapposto",
+        "hand on own hip",
+        "looking to the side",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-002 双手叉腰正视",
+      "prompt": "1girl, solo, standing, hands on own hips, head tilt, cowboy shot, straight-on",
+      "subtitle": "1级 全年齢 · standing / straight-on",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "站姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "standing",
+        "safe"
+      ],
+      "traits": [
+        "hands on own hips",
+        "head tilt",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-003 双手背后挺背",
+      "prompt": "1girl, solo, standing, arms behind back, head tilt, looking at viewer, full body, from above",
+      "subtitle": "1级 全年齢 · standing / from above",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "站姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "standing",
+        "safe"
+      ],
+      "traits": [
+        "arms behind back",
+        "head tilt",
+        "looking at viewer",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-004 举臂伸懒腰",
+      "prompt": "1girl, solo, standing, arms up, stretching, looking up, cowboy shot, from below",
+      "subtitle": "1级 全年齢 · standing / from below",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "站姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "standing",
+        "safe"
+      ],
+      "traits": [
+        "arms up",
+        "looking up",
+        "standing",
+        "stretching",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-005 单脚站立闭眼",
+      "prompt": "1girl, solo, standing on one leg, arm up, closed eyes, full body, pov",
+      "subtitle": "1级 全年齢 · standing / pov",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "站姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "standing",
+        "safe"
+      ],
+      "traits": [
+        "arm up",
+        "closed eyes",
+        "standing on one leg",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-006 踮脚伸展后仰",
+      "prompt": "1girl, solo, tiptoes, arms up, arched back, standing, full body, from side",
+      "subtitle": "1级 全年齢 · standing / from side",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "站姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "standing",
+        "safe"
+      ],
+      "traits": [
+        "arched back",
+        "arms up",
+        "standing",
+        "tiptoes",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-007 走动中回眸",
+      "prompt": "1girl, solo, walking, looking back, hand on own hip, cowboy shot, from behind",
+      "subtitle": "1级 全年齢 · standing / from behind",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "站姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "standing",
+        "safe"
+      ],
+      "traits": [
+        "hand on own hip",
+        "looking back",
+        "walking",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-008 侧倾屈膝单脚",
+      "prompt": "1girl, solo, standing, standing on one leg, leaning to the side, hand on own hip, full body, from side",
+      "subtitle": "1级 全年齢 · standing / from side",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "站姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "standing",
+        "safe"
+      ],
+      "traits": [
+        "hand on own hip",
+        "leaning to the side",
+        "standing",
+        "standing on one leg",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-009 交叉双腿并踝",
+      "prompt": "1girl, solo, standing, crossed legs, crossed ankles, hands on own hips, full body, from above",
+      "subtitle": "1级 全年齢 · standing / from above",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "站姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "standing",
+        "safe"
+      ],
+      "traits": [
+        "crossed ankles",
+        "crossed legs",
+        "hands on own hips",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-010 内八字并膝",
+      "prompt": "1girl, solo, standing, pigeon-toed, legs together, hand on own chest, cowboy shot, from above",
+      "subtitle": "1级 全年齢 · standing / from above",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "站姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "standing",
+        "safe"
+      ],
+      "traits": [
+        "hand on own chest",
+        "legs together",
+        "pigeon-toed",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-011 双臂交叉侧身",
+      "prompt": "1girl, solo, standing, crossed arms, leaning to the side, looking away, upper body, from side",
+      "subtitle": "1级 全年齢 · standing / from side",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "站姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "standing",
+        "safe"
+      ],
+      "traits": [
+        "crossed arms",
+        "leaning to the side",
+        "looking away",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-012 抱头仰视",
+      "prompt": "1girl, solo, standing, arms behind head, looking up, arched back, cowboy shot, from below",
+      "subtitle": "1级 全年齢 · standing / from below",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "站姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "standing",
+        "safe"
+      ],
+      "traits": [
+        "arched back",
+        "arms behind head",
+        "looking up",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-013 侧身撩发抬眼",
+      "prompt": "1girl, solo, standing, adjusting hair, looking to the side, head tilt, upper body, profile",
+      "subtitle": "1级 全年齢 · standing / profile",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "站姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "standing",
+        "safe"
+      ],
+      "traits": [
+        "adjusting hair",
+        "head tilt",
+        "looking to the side",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-014 单臂上举挺胸",
+      "prompt": "1girl, solo, standing, contrapposto, arm up, looking at viewer, cowboy shot, straight-on",
+      "subtitle": "1级 全年齢 · standing / straight-on",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "站姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "standing",
+        "safe"
+      ],
+      "traits": [
+        "arm up",
+        "contrapposto",
+        "looking at viewer",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-015 单腿前跨重心下压",
+      "prompt": "1girl, solo, standing, standing on one leg, leaning forward, arms behind back, full body, from below",
+      "subtitle": "1级 全年齢 · standing / from below",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "站姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "standing",
+        "safe"
+      ],
+      "traits": [
+        "arms behind back",
+        "leaning forward",
+        "standing",
+        "standing on one leg",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-016 面向镜头迈半步",
+      "prompt": "1girl, solo, standing, walking, looking at viewer, cowboy shot, pov",
+      "subtitle": "1级 全年齢 · standing / pov",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "站姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "standing",
+        "safe"
+      ],
+      "traits": [
+        "looking at viewer",
+        "standing",
+        "walking",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-017 侧脸轮廓站姿",
+      "prompt": "1girl, solo, standing, arms at sides, looking to the side, upper body, profile",
+      "subtitle": "1级 全年齢 · standing / profile",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "站姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "standing",
+        "safe"
+      ],
+      "traits": [
+        "arms at sides",
+        "looking to the side",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-018 双手交叠身前低头",
+      "prompt": "1girl, solo, standing, hand on own chest, hand on own stomach, looking down, cowboy shot, from above",
+      "subtitle": "1级 全年齢 · standing / from above",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "站姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "standing",
+        "safe"
+      ],
+      "traits": [
+        "hand on own chest",
+        "hand on own stomach",
+        "looking down",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-019 背身回眸叉腰",
+      "prompt": "1girl, solo, standing, looking back, hand on own hip, full body, from behind",
+      "subtitle": "1级 全年齢 · standing / from behind",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "站姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "standing",
+        "safe"
+      ],
+      "traits": [
+        "hand on own hip",
+        "looking back",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-020 单臂上伸侧倾",
+      "prompt": "1girl, solo, standing, arm up, leaning to the side, closed eyes, full body, dutch angle",
+      "subtitle": "1级 全年齢 · standing / dutch angle",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "站姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "standing",
+        "safe"
+      ],
+      "traits": [
+        "arm up",
+        "closed eyes",
+        "leaning to the side",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-021 双脚并拢贴墙站直",
+      "prompt": "1girl, solo, standing, legs together, arms at sides, head tilt, cowboy shot, from below",
+      "subtitle": "1级 全年齢 · standing / from below",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "站姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "standing",
+        "safe"
+      ],
+      "traits": [
+        "arms at sides",
+        "head tilt",
+        "legs together",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-022 椅上交叉腿",
+      "prompt": "1girl, solo, sitting, crossed legs, hand on own knee, looking away, cowboy shot, from side",
+      "subtitle": "1级 全年齢 · sitting / from side",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "坐姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "sitting",
+        "safe"
+      ],
+      "traits": [
+        "crossed legs",
+        "hand on own knee",
+        "looking away",
+        "sitting",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-023 地板盘腿托腮",
+      "prompt": "1girl, solo, sitting, on floor, indian style, head rest, looking at viewer, cowboy shot, from above",
+      "subtitle": "1级 全年齢 · sitting / from above",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "坐姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "sitting",
+        "safe"
+      ],
+      "traits": [
+        "head rest",
+        "indian style",
+        "looking at viewer",
+        "on floor",
+        "sitting",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-024 正坐双手垂放",
+      "prompt": "1girl, solo, seiza, arms at sides, looking down, full body, straight-on",
+      "subtitle": "1级 全年齢 · sitting / straight-on",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "坐姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "sitting",
+        "safe"
+      ],
+      "traits": [
+        "arms at sides",
+        "looking down",
+        "seiza",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-025 鸭子坐前倾",
+      "prompt": "1girl, solo, wariza, leaning forward, hand on own knee, cowboy shot, from side",
+      "subtitle": "1级 全年齢 · sitting / from side",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "坐姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "sitting",
+        "safe"
+      ],
+      "traits": [
+        "hand on own knee",
+        "leaning forward",
+        "wariza",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-026 抱膝坐抬头",
+      "prompt": "1girl, solo, sitting, hugging own legs, on floor, head tilt, looking up, full body, from below",
+      "subtitle": "1级 全年齢 · sitting / from below",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "坐姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "sitting",
+        "safe"
+      ],
+      "traits": [
+        "head tilt",
+        "hugging own legs",
+        "looking up",
+        "on floor",
+        "sitting",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-027 抱膝贴胸",
+      "prompt": "1girl, solo, knees to chest, sitting, looking at viewer, full body, from below",
+      "subtitle": "1级 全年齢 · sitting / from below",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "坐姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "sitting",
+        "safe"
+      ],
+      "traits": [
+        "knees to chest",
+        "looking at viewer",
+        "sitting",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-028 分腿坐双手后撑",
+      "prompt": "1girl, solo, sitting, arm support, leaning back, legs apart, full body, from above",
+      "subtitle": "1级 全年齢 · sitting / from above",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "坐姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "sitting",
+        "safe"
+      ],
+      "traits": [
+        "arm support",
+        "leaning back",
+        "legs apart",
+        "sitting",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-029 四字盘腿侧看",
+      "prompt": "1girl, solo, figure four sitting, looking at viewer, arm support, cowboy shot, from side",
+      "subtitle": "1级 全年齢 · sitting / from side",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "坐姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "sitting",
+        "safe"
+      ],
+      "traits": [
+        "arm support",
+        "figure four sitting",
+        "looking at viewer",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-030 蝴蝶坐并膝",
+      "prompt": "1girl, solo, butterfly sitting, legs together, looking down, full body, from above",
+      "subtitle": "1级 全年齢 · sitting / from above",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "坐姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "sitting",
+        "safe"
+      ],
+      "traits": [
+        "butterfly sitting",
+        "legs together",
+        "looking down",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-031 坐姿双脚离地",
+      "prompt": "1girl, solo, sitting, feet up, knee up, arms at sides, cowboy shot, from side",
+      "subtitle": "1级 全年齢 · sitting / from side",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "坐姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "sitting",
+        "safe"
+      ],
+      "traits": [
+        "arms at sides",
+        "feet up",
+        "knee up",
+        "sitting",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-032 反向骑坐双臂交叉",
+      "prompt": "1girl, solo, sitting backwards, crossed arms, looking at viewer, cowboy shot, from behind",
+      "subtitle": "1级 全年齢 · sitting / from behind",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "坐姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "sitting",
+        "safe"
+      ],
+      "traits": [
+        "crossed arms",
+        "looking at viewer",
+        "sitting backwards",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-033 坐姿后仰抬腿",
+      "prompt": "1girl, solo, sitting, leaning back, leg up, arm support, full body, from side",
+      "subtitle": "1级 全年齢 · sitting / from side",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "坐姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "sitting",
+        "safe"
+      ],
+      "traits": [
+        "arm support",
+        "leaning back",
+        "leg up",
+        "sitting",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-034 坐地曲膝抱踝",
+      "prompt": "1girl, solo, sitting, on floor, knees up, holding own leg, full body, from side",
+      "subtitle": "1级 全年齢 · sitting / from side",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "坐姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "sitting",
+        "safe"
+      ],
+      "traits": [
+        "holding own leg",
+        "knees up",
+        "on floor",
+        "sitting",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-035 蜷缩抱自身",
+      "prompt": "1girl, solo, curled up, self hug, closed eyes, cowboy shot, from above",
+      "subtitle": "1级 全年齢 · sitting / from above",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "坐姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "sitting",
+        "safe"
+      ],
+      "traits": [
+        "closed eyes",
+        "curled up",
+        "self hug",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-036 坐地回望",
+      "prompt": "1girl, solo, sitting, on floor, looking back, cowboy shot, from behind",
+      "subtitle": "1级 全年齢 · sitting / from behind",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "坐姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "sitting",
+        "safe"
+      ],
+      "traits": [
+        "looking back",
+        "on floor",
+        "sitting",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-037 收腿侧坐",
+      "prompt": "1girl, solo, sitting, crossed legs, arms at sides, looking at viewer, cowboy shot, from below",
+      "subtitle": "1级 全年齢 · sitting / from below",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "坐姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "sitting",
+        "safe"
+      ],
+      "traits": [
+        "arms at sides",
+        "crossed legs",
+        "looking at viewer",
+        "sitting",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-038 坐地前倾双手撑地",
+      "prompt": "1girl, solo, sitting, leaning forward, arm support, looking at viewer, cowboy shot, pov",
+      "subtitle": "1级 全年齢 · sitting / pov",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "坐姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "sitting",
+        "safe"
+      ],
+      "traits": [
+        "arm support",
+        "leaning forward",
+        "looking at viewer",
+        "sitting",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-039 双膝跪挺背",
+      "prompt": "1girl, solo, kneeling, arms behind back, looking up, full body, from side",
+      "subtitle": "1级 全年齢 · kneeling / from side",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "跪姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "kneeling",
+        "safe"
+      ],
+      "traits": [
+        "arms behind back",
+        "kneeling",
+        "looking up",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-040 单膝跪地",
+      "prompt": "1girl, solo, on one knee, hand on own thigh, looking at viewer, cowboy shot, from side",
+      "subtitle": "1级 全年齢 · kneeling / from side",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "跪姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "kneeling",
+        "safe"
+      ],
+      "traits": [
+        "hand on own thigh",
+        "looking at viewer",
+        "on one knee",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-041 跪坐后仰",
+      "prompt": "1girl, solo, kneeling, leaning back, arms at sides, full body, from below",
+      "subtitle": "1级 全年齢 · kneeling / from below",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "跪姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "kneeling",
+        "safe"
+      ],
+      "traits": [
+        "arms at sides",
+        "kneeling",
+        "leaning back",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-042 跪姿前倾撑地",
+      "prompt": "1girl, solo, kneeling, leaning forward, arm support, looking down, full body, from above",
+      "subtitle": "1级 全年齢 · kneeling / from above",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "跪姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "kneeling",
+        "safe"
+      ],
+      "traits": [
+        "arm support",
+        "kneeling",
+        "leaning forward",
+        "looking down",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-043 跪姿抱头仰背",
+      "prompt": "1girl, solo, kneeling, arms behind head, arched back, closed eyes, cowboy shot, from below",
+      "subtitle": "1级 全年齢 · kneeling / from below",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "跪姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "kneeling",
+        "safe"
+      ],
+      "traits": [
+        "arched back",
+        "arms behind head",
+        "closed eyes",
+        "kneeling",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-044 跪姿回眸",
+      "prompt": "1girl, solo, kneeling, looking back, hand on own chest, cowboy shot, from behind",
+      "subtitle": "1级 全年齢 · kneeling / from behind",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "跪姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "kneeling",
+        "safe"
+      ],
+      "traits": [
+        "hand on own chest",
+        "kneeling",
+        "looking back",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-045 单膝跪扶脚踝",
+      "prompt": "1girl, solo, on one knee, holding own leg, looking down, full body, from above",
+      "subtitle": "1级 全年齢 · kneeling / from above",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "跪姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "kneeling",
+        "safe"
+      ],
+      "traits": [
+        "holding own leg",
+        "looking down",
+        "on one knee",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-046 跪姿侧倾举手",
+      "prompt": "1girl, solo, kneeling, arm up, leaning to the side, looking to the side, full body, dutch angle",
+      "subtitle": "1级 全年齢 · kneeling / dutch angle",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "跪姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "kneeling",
+        "safe"
+      ],
+      "traits": [
+        "arm up",
+        "kneeling",
+        "leaning to the side",
+        "looking to the side",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-047 正坐并膝垂手",
+      "prompt": "1girl, solo, seiza, legs together, arms at sides, head tilt, upper body, straight-on",
+      "subtitle": "1级 全年齢 · kneeling / straight-on",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "跪姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "kneeling",
+        "safe"
+      ],
+      "traits": [
+        "arms at sides",
+        "head tilt",
+        "legs together",
+        "seiza",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-048 跪姿伸展背部",
+      "prompt": "1girl, solo, kneeling, stretching, arms up, full body, from below",
+      "subtitle": "1级 全年齢 · kneeling / from below",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "跪姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "kneeling",
+        "safe"
+      ],
+      "traits": [
+        "arms up",
+        "kneeling",
+        "stretching",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-049 跪姿俯视镜头",
+      "prompt": "1girl, solo, kneeling, looking down, looking at viewer, cowboy shot, from below",
+      "subtitle": "1级 全年齢 · kneeling / from below",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "跪姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "kneeling",
+        "safe"
+      ],
+      "traits": [
+        "kneeling",
+        "looking at viewer",
+        "looking down",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-050 单膝跪侧脸",
+      "prompt": "1girl, solo, on one knee, arms at sides, looking to the side, cowboy shot, profile",
+      "subtitle": "1级 全年齢 · kneeling / profile",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "跪姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "kneeling",
+        "safe"
+      ],
+      "traits": [
+        "arms at sides",
+        "looking to the side",
+        "on one knee",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-051 蹲姿抱膝抬头",
+      "prompt": "1girl, solo, squatting, hugging own legs, looking up, full body, from side",
+      "subtitle": "1级 全年齢 · squatting / from side",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "蹲姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "squatting",
+        "safe"
+      ],
+      "traits": [
+        "hugging own legs",
+        "looking up",
+        "squatting",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-052 蹲姿叉腰",
+      "prompt": "1girl, solo, squatting, hands on own hips, head tilt, cowboy shot, straight-on",
+      "subtitle": "1级 全年齢 · squatting / straight-on",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "蹲姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "squatting",
+        "safe"
+      ],
+      "traits": [
+        "hands on own hips",
+        "head tilt",
+        "squatting",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-053 蹲姿前倾探头",
+      "prompt": "1girl, solo, squatting, leaning forward, head tilt, full body, from above",
+      "subtitle": "1级 全年齢 · squatting / from above",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "蹲姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "squatting",
+        "safe"
+      ],
+      "traits": [
+        "head tilt",
+        "leaning forward",
+        "squatting",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-054 蹲姿脚尖撑地",
+      "prompt": "1girl, solo, squatting, tiptoes, legs together, full body, from below",
+      "subtitle": "1级 全年齢 · squatting / from below",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "蹲姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "squatting",
+        "safe"
+      ],
+      "traits": [
+        "legs together",
+        "squatting",
+        "tiptoes",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-055 蹲姿起跳前",
+      "prompt": "1girl, solo, squatting, arms behind back, looking at viewer, cowboy shot, from above",
+      "subtitle": "1级 全年齢 · squatting / from above",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "蹲姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "squatting",
+        "safe"
+      ],
+      "traits": [
+        "arms behind back",
+        "looking at viewer",
+        "squatting",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-056 蹲姿侧身回望",
+      "prompt": "1girl, solo, squatting, looking back, knees up, full body, from behind",
+      "subtitle": "1级 全年齢 · squatting / from behind",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "蹲姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "squatting",
+        "safe"
+      ],
+      "traits": [
+        "knees up",
+        "looking back",
+        "squatting",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-057 蹲姿双臂前伸",
+      "prompt": "1girl, solo, squatting, outstretched arms, smile, cowboy shot, foreshortening",
+      "subtitle": "1级 全年齢 · squatting / foreshortening",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "蹲姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "squatting",
+        "safe"
+      ],
+      "traits": [
+        "outstretched arms",
+        "smile",
+        "squatting",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-058 蹲姿抱头闭眼",
+      "prompt": "1girl, solo, squatting, arms behind head, closed eyes, full body, from above",
+      "subtitle": "1级 全年齢 · squatting / from above",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "蹲姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "squatting",
+        "safe"
+      ],
+      "traits": [
+        "arms behind head",
+        "closed eyes",
+        "squatting",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-059 仰卧双臂平展",
+      "prompt": "1girl, solo, on back, outstretched arms, lying, full body, from above",
+      "subtitle": "1级 全年齢 · lying / from above",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "卧姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "lying",
+        "safe"
+      ],
+      "traits": [
+        "lying",
+        "on back",
+        "outstretched arms",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-060 侧卧屈膝支头",
+      "prompt": "1girl, solo, on side, knees up, arm support, lying, full body, from above",
+      "subtitle": "1级 全年齢 · lying / from above",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "卧姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "lying",
+        "safe"
+      ],
+      "traits": [
+        "arm support",
+        "knees up",
+        "lying",
+        "on side",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-061 趴地托腮翘脚",
+      "prompt": "1girl, solo, on stomach, head rest, feet up, full body, from side",
+      "subtitle": "1级 全年齢 · lying / from side",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "卧姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "lying",
+        "safe"
+      ],
+      "traits": [
+        "feet up",
+        "head rest",
+        "on stomach",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-062 仰卧抬手仰望",
+      "prompt": "1girl, solo, on back, arm up, looking up, cowboy shot, from above",
+      "subtitle": "1级 全年齢 · lying / from above",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "卧姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "lying",
+        "safe"
+      ],
+      "traits": [
+        "arm up",
+        "looking up",
+        "on back",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-063 侧卧抬腿叉腰",
+      "prompt": "1girl, solo, on side, leg lift, hand on own hip, full body, from above",
+      "subtitle": "1级 全年齢 · lying / from above",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "卧姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "lying",
+        "safe"
+      ],
+      "traits": [
+        "hand on own hip",
+        "leg lift",
+        "on side",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-064 趴卧双腿翘起",
+      "prompt": "1girl, solo, on stomach, legs up, arms at sides, full body, from above",
+      "subtitle": "1级 全年齢 · lying / from above",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "卧姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "lying",
+        "safe"
+      ],
+      "traits": [
+        "arms at sides",
+        "legs up",
+        "on stomach",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-065 仰卧曲膝手放腹部",
+      "prompt": "1girl, solo, on back, knees up, hand on own stomach, looking at viewer, full body, from side",
+      "subtitle": "1级 全年齢 · lying / from side",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "卧姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "lying",
+        "safe"
+      ],
+      "traits": [
+        "hand on own stomach",
+        "knees up",
+        "looking at viewer",
+        "on back",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-066 侧卧抱膝蜷起",
+      "prompt": "1girl, solo, on side, hugging own legs, closed eyes, full body, from side",
+      "subtitle": "1级 全年齢 · lying / from side",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "卧姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "lying",
+        "safe"
+      ],
+      "traits": [
+        "closed eyes",
+        "hugging own legs",
+        "on side",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-067 趴地抬头看镜头",
+      "prompt": "1girl, solo, on stomach, looking at viewer, head tilt, cowboy shot, pov",
+      "subtitle": "1级 全年齢 · lying / pov",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "卧姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "lying",
+        "safe"
+      ],
+      "traits": [
+        "head tilt",
+        "looking at viewer",
+        "on stomach",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-068 仰卧曲膝脚掌撑地",
+      "prompt": "1girl, solo, on back, knees up, arms at sides, looking up, full body, from side",
+      "subtitle": "1级 全年齢 · lying / from side",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "卧姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "lying",
+        "safe"
+      ],
+      "traits": [
+        "arms at sides",
+        "knees up",
+        "looking up",
+        "on back",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-069 侧卧伸展上肢",
+      "prompt": "1girl, solo, on side, stretching, arm up, lying, full body, from above",
+      "subtitle": "1级 全年齢 · lying / from above",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "卧姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "lying",
+        "safe"
+      ],
+      "traits": [
+        "arm up",
+        "lying",
+        "on side",
+        "stretching",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-070 仰卧漂浮",
+      "prompt": "1girl, solo, floating, on back, outstretched arms, wide shot, from above",
+      "subtitle": "1级 全年齢 · lying / from above",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "卧姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "lying",
+        "safe"
+      ],
+      "traits": [
+        "floating",
+        "on back",
+        "outstretched arms",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-071 侧卧支头侧身曲线",
+      "prompt": "1girl, solo, on side, arm support, arched back, looking at viewer, cowboy shot, from above",
+      "subtitle": "1级 全年齢 · lying / from above",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "卧姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "lying",
+        "safe"
+      ],
+      "traits": [
+        "arched back",
+        "arm support",
+        "looking at viewer",
+        "on side",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-072 仰卧双手抱头",
+      "prompt": "1girl, solo, on back, arms behind head, arched back, cowboy shot, from side",
+      "subtitle": "1级 全年齢 · lying / from side",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "卧姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "lying",
+        "safe"
+      ],
+      "traits": [
+        "arched back",
+        "arms behind head",
+        "on back",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-073 趴地双腿并拢回望",
+      "prompt": "1girl, solo, on stomach, legs together, looking back, full body, from behind",
+      "subtitle": "1级 全年齢 · lying / from behind",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "卧姿"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "lying",
+        "safe"
+      ],
+      "traits": [
+        "legs together",
+        "looking back",
+        "on stomach",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-074 四肢着地抬头",
+      "prompt": "1girl, solo, all fours, looking at viewer, looking up, full body, from side",
+      "subtitle": "1级 全年齢 · all_fours / from side",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "四肢着地"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "all_fours",
+        "safe"
+      ],
+      "traits": [
+        "all fours",
+        "looking at viewer",
+        "looking up",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-075 四肢着地低头",
+      "prompt": "1girl, solo, all fours, looking down, head tilt, full body, from above",
+      "subtitle": "1级 全年齢 · all_fours / from above",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "四肢着地"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "all_fours",
+        "safe"
+      ],
+      "traits": [
+        "all fours",
+        "head tilt",
+        "looking down",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-076 四肢着地回望",
+      "prompt": "1girl, solo, all fours, looking back, arched back, cowboy shot, from behind",
+      "subtitle": "1级 全年齢 · all_fours / from behind",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "四肢着地"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "all_fours",
+        "safe"
+      ],
+      "traits": [
+        "all fours",
+        "arched back",
+        "looking back",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-077 四肢着地举一臂",
+      "prompt": "1girl, solo, all fours, arm up, looking to the side, full body, from side",
+      "subtitle": "1级 全年齢 · all_fours / from side",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "四肢着地"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "all_fours",
+        "safe"
+      ],
+      "traits": [
+        "all fours",
+        "arm up",
+        "looking to the side",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-078 四肢着地压背闭眼",
+      "prompt": "1girl, solo, all fours, arched back, closed eyes, cowboy shot, from above",
+      "subtitle": "1级 全年齢 · all_fours / from above",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "四肢着地"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "all_fours",
+        "safe"
+      ],
+      "traits": [
+        "all fours",
+        "arched back",
+        "closed eyes",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-079 四肢着地单腿后伸",
+      "prompt": "1girl, solo, all fours, leg up, looking back, full body, from side",
+      "subtitle": "1级 全年齢 · all_fours / from side",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "四肢着地"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "all_fours",
+        "safe"
+      ],
+      "traits": [
+        "all fours",
+        "leg up",
+        "looking back",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-080 四肢着地前探",
+      "prompt": "1girl, solo, all fours, leaning forward, looking at viewer, full body, from below",
+      "subtitle": "1级 全年齢 · all_fours / from below",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "四肢着地"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "all_fours",
+        "safe"
+      ],
+      "traits": [
+        "all fours",
+        "leaning forward",
+        "looking at viewer",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-081 四肢着地欲起身",
+      "prompt": "1girl, solo, all fours, knee up, looking up, full body, from above",
+      "subtitle": "1级 全年齢 · all_fours / from above",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "四肢着地"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "all_fours",
+        "safe"
+      ],
+      "traits": [
+        "all fours",
+        "knee up",
+        "looking up",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-082 跃起离地",
+      "prompt": "1girl, solo, jumping, arms up, looking up, full body, from below",
+      "subtitle": "1级 全年齢 · dynamic / from below",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "动态"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "dynamic",
+        "safe"
+      ],
+      "traits": [
+        "arms up",
+        "jumping",
+        "looking up",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-083 奔跑侧身",
+      "prompt": "1girl, solo, running, leaning forward, arm up, full body, from side",
+      "subtitle": "1级 全年齢 · dynamic / from side",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "动态"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "dynamic",
+        "safe"
+      ],
+      "traits": [
+        "arm up",
+        "leaning forward",
+        "running",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-084 跳跃单膝抬起",
+      "prompt": "1girl, solo, jumping, knee up, outstretched arms, full body, fisheye",
+      "subtitle": "1级 全年齢 · dynamic / fisheye",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "动态"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "dynamic",
+        "safe"
+      ],
+      "traits": [
+        "jumping",
+        "knee up",
+        "outstretched arms",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-085 走动转身",
+      "prompt": "1girl, solo, walking, arms behind back, looking away, wide shot, dutch angle",
+      "subtitle": "1级 全年齢 · dynamic / dutch angle",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "动态"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "dynamic",
+        "safe"
+      ],
+      "traits": [
+        "arms behind back",
+        "looking away",
+        "walking",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-086 踮脚前伸",
+      "prompt": "1girl, solo, stretching, tiptoes, arms up, full body, from side",
+      "subtitle": "1级 全年齢 · dynamic / from side",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "动态"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "dynamic",
+        "safe"
+      ],
+      "traits": [
+        "arms up",
+        "stretching",
+        "tiptoes",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-087 空中漂浮屈腿",
+      "prompt": "1girl, solo, floating, legs up, outstretched arms, wide shot, from above",
+      "subtitle": "1级 全年齢 · dynamic / from above",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "动态"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "dynamic",
+        "safe"
+      ],
+      "traits": [
+        "floating",
+        "legs up",
+        "outstretched arms",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-088 转身发丝遮眼",
+      "prompt": "1girl, solo, standing, looking back, hair over one eye, cowboy shot, from behind",
+      "subtitle": "1级 全年齢 · dynamic / from behind",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "动态"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "dynamic",
+        "safe"
+      ],
+      "traits": [
+        "hair over one eye",
+        "looking back",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-089 坐地打哈欠伸懒腰",
+      "prompt": "1girl, solo, yawning, stretching, sitting, cowboy shot, profile",
+      "subtitle": "1级 全年齢 · dynamic / profile",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "动态"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "dynamic",
+        "safe"
+      ],
+      "traits": [
+        "sitting",
+        "stretching",
+        "yawning",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-090 弯腰拉伸腿后侧",
+      "prompt": "1girl, solo, standing, bent over, stretching, looking down, full body, from behind",
+      "subtitle": "1级 全年齢 · dynamic / from behind",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "动态"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "dynamic",
+        "safe"
+      ],
+      "traits": [
+        "bent over",
+        "looking down",
+        "standing",
+        "stretching",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-091 跑动回望",
+      "prompt": "1girl, solo, running, looking back, arms behind back, full body, from behind",
+      "subtitle": "1级 全年齢 · dynamic / from behind",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "动态"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "dynamic",
+        "safe"
+      ],
+      "traits": [
+        "arms behind back",
+        "looking back",
+        "running",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-092 下落张臂",
+      "prompt": "1girl, solo, jumping, legs apart, arms up, cowboy shot, from below",
+      "subtitle": "1级 全年齢 · dynamic / from below",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "动态"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "dynamic",
+        "safe"
+      ],
+      "traits": [
+        "arms up",
+        "jumping",
+        "legs apart",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-093 旋身侧倾举手",
+      "prompt": "1girl, solo, standing, arm up, leaning to the side, looking away, wide shot, dutch angle",
+      "subtitle": "1级 全年齢 · dynamic / dutch angle",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "动态"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "dynamic",
+        "safe"
+      ],
+      "traits": [
+        "arm up",
+        "leaning to the side",
+        "looking away",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-094 后仰舒展",
+      "prompt": "1girl, solo, standing, stretching, leaning back, closed eyes, full body, from below",
+      "subtitle": "1级 全年齢 · dynamic / from below",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "动态"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "dynamic",
+        "safe"
+      ],
+      "traits": [
+        "closed eyes",
+        "leaning back",
+        "standing",
+        "stretching",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-095 前倾扶膝",
+      "prompt": "1girl, solo, leaning forward, standing, hand on own knee, looking at viewer, full body, foreshortening",
+      "subtitle": "1级 全年齢 · leaning / foreshortening",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "前倾弯腰"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "leaning",
+        "safe"
+      ],
+      "traits": [
+        "hand on own knee",
+        "leaning forward",
+        "looking at viewer",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-096 弯腰俯身",
+      "prompt": "1girl, solo, bent over, standing, legs together, looking down, full body, from behind",
+      "subtitle": "1级 全年齢 · leaning / from behind",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "前倾弯腰"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "leaning",
+        "safe"
+      ],
+      "traits": [
+        "bent over",
+        "legs together",
+        "looking down",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-097 后仰挺胸",
+      "prompt": "1girl, solo, leaning back, standing, arms behind back, looking up, cowboy shot, from below",
+      "subtitle": "1级 全年齢 · leaning / from below",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "前倾弯腰"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "leaning",
+        "safe"
+      ],
+      "traits": [
+        "arms behind back",
+        "leaning back",
+        "looking up",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-098 侧倾重心转移",
+      "prompt": "1girl, solo, leaning to the side, standing, arm up, head tilt, full body, straight-on",
+      "subtitle": "1级 全年齢 · leaning / straight-on",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "前倾弯腰"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "leaning",
+        "safe"
+      ],
+      "traits": [
+        "arm up",
+        "head tilt",
+        "leaning to the side",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-099 俯身双臂前伸",
+      "prompt": "1girl, solo, bent over, outstretched arms, standing, full body, from side",
+      "subtitle": "1级 全年齢 · leaning / from side",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "前倾弯腰"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "leaning",
+        "safe"
+      ],
+      "traits": [
+        "bent over",
+        "outstretched arms",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-100 前倾回眸",
+      "prompt": "1girl, solo, leaning forward, looking back, standing, cowboy shot, from behind",
+      "subtitle": "1级 全年齢 · leaning / from behind",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "前倾弯腰"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "leaning",
+        "safe"
+      ],
+      "traits": [
+        "leaning forward",
+        "looking back",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-101 弯腰侧看叉腰",
+      "prompt": "1girl, solo, bent over, looking to the side, hand on own hip, cowboy shot, dutch angle",
+      "subtitle": "1级 全年齢 · leaning / dutch angle",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "前倾弯腰"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "leaning",
+        "safe"
+      ],
+      "traits": [
+        "bent over",
+        "hand on own hip",
+        "looking to the side",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-102 后仰张臂",
+      "prompt": "1girl, solo, leaning back, outstretched arms, arched back, closed eyes, full body, from below",
+      "subtitle": "1级 全年齢 · leaning / from below",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "前倾弯腰"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "leaning",
+        "safe"
+      ],
+      "traits": [
+        "arched back",
+        "closed eyes",
+        "leaning back",
+        "outstretched arms",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-103 前倾抬膝扶膝",
+      "prompt": "1girl, solo, leaning forward, knee up, hand on own knee, full body, from side",
+      "subtitle": "1级 全年齢 · leaning / from side",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "前倾弯腰"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "leaning",
+        "safe"
+      ],
+      "traits": [
+        "hand on own knee",
+        "knee up",
+        "leaning forward",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-104 侧倾举手外景感",
+      "prompt": "1girl, solo, leaning to the side, arm up, standing, full body, from outside",
+      "subtitle": "1级 全年齢 · leaning / from outside",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "前倾弯腰"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "leaning",
+        "safe"
+      ],
+      "traits": [
+        "arm up",
+        "leaning to the side",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-105 双臂上举正视",
+      "prompt": "1girl, solo, arms up, standing, looking up, upper body, straight-on",
+      "subtitle": "1级 全年齢 · arms / straight-on",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "手臂上身"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "arms",
+        "safe"
+      ],
+      "traits": [
+        "arms up",
+        "looking up",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-106 双手抱头正面",
+      "prompt": "1girl, solo, arms behind head, standing, closed eyes, upper body, straight-on",
+      "subtitle": "1级 全年齢 · arms / straight-on",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "手臂上身"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "arms",
+        "safe"
+      ],
+      "traits": [
+        "arms behind head",
+        "closed eyes",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-107 双手捧脸",
+      "prompt": "1girl, solo, hands on own face, standing, head tilt, smile, upper body, from above",
+      "subtitle": "1级 全年齢 · arms / from above",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "手臂上身"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "arms",
+        "safe"
+      ],
+      "traits": [
+        "hands on own face",
+        "head tilt",
+        "smile",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-108 单臂托腮",
+      "prompt": "1girl, solo, head rest, standing, looking at viewer, upper body, profile",
+      "subtitle": "1级 全年齢 · arms / profile",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "手臂上身"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "arms",
+        "safe"
+      ],
+      "traits": [
+        "head rest",
+        "looking at viewer",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-109 手指抵唇",
+      "prompt": "1girl, solo, finger to mouth, standing, looking at viewer, head tilt, upper body, from above",
+      "subtitle": "1级 全年齢 · arms / from above",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "手臂上身"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "arms",
+        "safe"
+      ],
+      "traits": [
+        "finger to mouth",
+        "head tilt",
+        "looking at viewer",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-110 举手剪刀手",
+      "prompt": "1girl, solo, v, arm up, standing, smile, upper body, straight-on",
+      "subtitle": "1级 全年齢 · arms / straight-on",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "手臂上身"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "arms",
+        "safe"
+      ],
+      "traits": [
+        "arm up",
+        "smile",
+        "standing",
+        "v",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-111 双手背后前倾",
+      "prompt": "1girl, solo, arms behind back, standing, leaning forward, looking at viewer, upper body, from behind",
+      "subtitle": "1级 全年齢 · arms / from behind",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "手臂上身"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "arms",
+        "safe"
+      ],
+      "traits": [
+        "arms behind back",
+        "leaning forward",
+        "looking at viewer",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-112 掩嘴轻笑",
+      "prompt": "1girl, solo, covering own mouth, standing, looking away, close-up, profile",
+      "subtitle": "1级 全年齢 · arms / profile",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "手臂上身"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "arms",
+        "safe"
+      ],
+      "traits": [
+        "covering own mouth",
+        "looking away",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-113 俏皮敬礼",
+      "prompt": "1girl, solo, salute, standing, smile, upper body, dutch angle",
+      "subtitle": "1级 全年齢 · arms / dutch angle",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "手臂上身"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "arms",
+        "safe"
+      ],
+      "traits": [
+        "salute",
+        "smile",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-114 腰线侧倾特写",
+      "prompt": "1girl, solo, standing, leaning to the side, midriff, navel, lower body, from side",
+      "subtitle": "1级 全年齢 · detail / from side",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "姿态特写"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "detail",
+        "safe"
+      ],
+      "traits": [
+        "leaning to the side",
+        "midriff",
+        "navel",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-115 腿部线条仰视",
+      "prompt": "1girl, solo, standing, legs apart, long legs, lower body, foreshortening",
+      "subtitle": "1级 全年齢 · detail / foreshortening",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "姿态特写"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "detail",
+        "safe"
+      ],
+      "traits": [
+        "legs apart",
+        "long legs",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-116 赤脚足部特写",
+      "prompt": "1girl, solo, barefoot, toes, standing on one leg, foot focus, from above",
+      "subtitle": "1级 全年齢 · detail / from above",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "姿态特写"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "detail",
+        "safe"
+      ],
+      "traits": [
+        "barefoot",
+        "standing on one leg",
+        "toes",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-117 脚底展示",
+      "prompt": "1girl, solo, soles, barefoot, sitting, feet up, foot focus, from side",
+      "subtitle": "1级 全年齢 · detail / from side",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "姿态特写"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "detail",
+        "safe"
+      ],
+      "traits": [
+        "barefoot",
+        "feet up",
+        "sitting",
+        "soles",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-118 肩背线条特写",
+      "prompt": "1girl, solo, bare back, standing, looking back, upper body, from behind",
+      "subtitle": "1级 全年齢 · detail / from behind",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "姿态特写"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "detail",
+        "safe"
+      ],
+      "traits": [
+        "bare back",
+        "looking back",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-119 侧脸轮廓特写",
+      "prompt": "1girl, solo, profile, head tilt, closed eyes, standing, close-up, from side",
+      "subtitle": "1级 全年齢 · detail / from side",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "姿态特写"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "detail",
+        "safe"
+      ],
+      "traits": [
+        "closed eyes",
+        "head tilt",
+        "profile",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-120 锁骨手部特写",
+      "prompt": "1girl, solo, bare shoulders, hand on own chest, standing, close-up, from above",
+      "subtitle": "1级 全年齢 · detail / from above",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "姿态特写"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "detail",
+        "safe"
+      ],
+      "traits": [
+        "bare shoulders",
+        "hand on own chest",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-121 坐姿腿部并拢",
+      "prompt": "1girl, solo, sitting, thighs, bare legs, legs together, lower body, straight-on",
+      "subtitle": "1级 全年齢 · detail / straight-on",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "姿态特写"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "detail",
+        "safe"
+      ],
+      "traits": [
+        "bare legs",
+        "legs together",
+        "sitting",
+        "thighs",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-122 后仰腰部特写",
+      "prompt": "1girl, solo, standing, arched back, midriff, upper body, foreshortening",
+      "subtitle": "1级 全年齢 · detail / foreshortening",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "姿态特写"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "detail",
+        "safe"
+      ],
+      "traits": [
+        "arched back",
+        "midriff",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-123 颈肩转体特写",
+      "prompt": "1girl, solo, standing, head tilt, bare shoulders, looking back, close-up, from behind",
+      "subtitle": "1级 全年齢 · detail / from behind",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "姿态特写"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "detail",
+        "safe"
+      ],
+      "traits": [
+        "bare shoulders",
+        "head tilt",
+        "looking back",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-124 仰卧举腿足底朝上",
+      "prompt": "1girl, solo, on back, legs up, soles, barefoot, foot focus, from above",
+      "subtitle": "1级 全年齢 · foot / from above",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "足部聚焦"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "foot",
+        "safe"
+      ],
+      "traits": [
+        "barefoot",
+        "legs up",
+        "on back",
+        "soles",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-125 坐姿脚掌相贴",
+      "prompt": "1girl, solo, butterfly sitting, soles, barefoot, legs apart, full body, from above",
+      "subtitle": "1级 全年齢 · foot / from above",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "足部聚焦"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "foot",
+        "safe"
+      ],
+      "traits": [
+        "barefoot",
+        "butterfly sitting",
+        "legs apart",
+        "soles",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-126 单腿抬起足底朝镜头",
+      "prompt": "1girl, solo, standing, leg up, soles, barefoot, foot focus, from below",
+      "subtitle": "1级 全年齢 · foot / from below",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "足部聚焦"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "foot",
+        "safe"
+      ],
+      "traits": [
+        "barefoot",
+        "leg up",
+        "soles",
+        "standing",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-127 蹲姿踮脚脚尖撑地",
+      "prompt": "1girl, solo, squatting, tiptoes, soles, barefoot, foot focus, from side",
+      "subtitle": "1级 全年齢 · foot / from side",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "足部聚焦"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "foot",
+        "safe"
+      ],
+      "traits": [
+        "barefoot",
+        "soles",
+        "squatting",
+        "tiptoes",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-128 跪坐后翘双脚",
+      "prompt": "1girl, solo, kneeling, feet up, soles, barefoot, foot focus, from behind",
+      "subtitle": "1级 全年齢 · foot / from behind",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "足部聚焦"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "foot",
+        "safe"
+      ],
+      "traits": [
+        "barefoot",
+        "feet up",
+        "kneeling",
+        "soles",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-129 交叉脚踝脚趾特写",
+      "prompt": "1girl, solo, crossed ankles, toes, sitting, barefoot, close-up, from side",
+      "subtitle": "1级 全年齢 · foot / from side",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "足部聚焦"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "foot",
+        "safe"
+      ],
+      "traits": [
+        "barefoot",
+        "crossed ankles",
+        "sitting",
+        "toes",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-130 脚趾蜷起低头看",
+      "prompt": "1girl, solo, toe scrunch, barefoot, standing, looking down, foot focus, from above",
+      "subtitle": "1级 全年齢 · foot / from above",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "足部聚焦"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "foot",
+        "safe"
+      ],
+      "traits": [
+        "barefoot",
+        "looking down",
+        "standing",
+        "toe scrunch",
+        "tier1"
+      ]
+    },
+    {
+      "section": "pose",
+      "title": "L1-131 坐地扶脚踝伸展",
+      "prompt": "1girl, solo, sitting, holding own leg, barefoot, toes, cowboy shot, from side",
+      "subtitle": "1级 全年齢 · foot / from side",
+      "gender": "unknown",
+      "hair": "",
+      "eye": "",
+      "copyright": "",
+      "groups": [
+        "1级 全年齢",
+        "足部聚焦"
+      ],
+      "categories": [
+        "1级 全年齢",
+        "foot",
+        "safe"
+      ],
+      "traits": [
+        "barefoot",
+        "holding own leg",
+        "sitting",
+        "toes",
+        "tier1"
+      ]
+    }
+  ]
+}
