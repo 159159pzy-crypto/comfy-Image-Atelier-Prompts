@@ -172,19 +172,23 @@
     }
   ],
   "item_schema": {
-    "section": "固定 pose",
+    "section": "pose",
     "title": "L{级}-{序号} {中文姿势名}，全库唯一",
-    "prompt": "人数 → 姿势标签 → 取景 → 视角（英文标签，逗号分隔）",
+    "prompt": "人数 → 姿势与相关标签 → 取景 → 视角（英文标签，逗号分隔）",
     "subtitle": "{级别} · {姿势家族} / {视角}",
+    "gender": "unknown",
+    "hair": "",
+    "eye": "",
+    "copyright": "",
     "groups": "[级别, 姿势家族]",
     "categories": "[级别, 姿势家族 slug, 安全分级]",
-    "traits": "姿势标签排序 + tierN"
+    "traits": "条目标签排序 + tierN"
   },
   "notes": [
     "整包导入用 pose-expansion-all-634.json；按级导入用 pose-level*-*.json",
-    "prompt 以人数/姿势/取景/视角为主，仅少量视线、闭眼、微笑等姿势相关面部标签；不含背景、服装、光影，避免与随机台的背景/服装字段打架",
-    "3-5 级条目请把质量前缀里的 safe 换成 nsfw / explicit",
-    "全部标签已对照 Danbooru 标签库校验存在，繁体/别名写法已换成规范名",
+    "prompt 以人数/姿势/取景/视角为主，另有少量服装穿脱、道具/状态与面部标签；不含具体背景与光影，避免与随机台的背景字段打架",
+    "3-5 级条目建议按所用模型的质量前缀写法，把 safe 换成 nsfw / explicit",
+    "全部标签均可命中 Danbooru 标签库（下划线写法在 prompt 中转为空格），繁体/别名写法已换成规范名",
     "视角统计按每条主视角（subtitle 末尾的视角）计数；L1-119 另带 profile 标签，未重复计入",
     "家族统计按 categories[1] 聚合；站姿与站立位均为 standing"
   ]

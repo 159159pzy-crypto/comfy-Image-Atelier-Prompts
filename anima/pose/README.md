@@ -42,24 +42,24 @@
 - `subtitle`：`1级 全年齢 · standing / from side`，直接看出家族和视角。
 - `groups`：`[级别, 姿势家族]`，导入后在大项下分别建立级别与家族分组，条目同时归入两组（例如同时出现在「1级 全年齢」和「站姿」下）。`站姿` 与 `站立位` 是两个独立家族分组，后者用于站立位性行为条目。
 - `categories`：`[级别, 家族 slug, safe|sensitive|nsfw|explicit]`，第三位可直接筛分级；`站姿` 与 `站立位` 在源包里都记为 `standing`。
-- `traits`：姿势标签排序 + `tierN`，用于搜索。
+- `traits`：条目标签排序 + `tierN`，用于搜索。
 
-`prompt` 以人数、姿势、取景和视角标签为主；少量条目包含视线、闭眼、微笑等与姿势相关的面部标签，不含场景、服装或光影。
+`prompt` 以人数、姿势、取景和视角标签为主；少量条目包含服装穿脱/遮挡（如 `clothes pull`、`skirt lift`、`towel`、`see-through clothes`）、道具/状态（如 `holding sex toy`、`on floor`、`after bathing`）以及视线、闭眼、微笑等面部标签；不含具体背景和光影。
 
-**为什么不写场景**：随机台字段顺序是 quality → artist → people → character → clothing → pose → background → expression，
-姿势正文里带场景会和背景字段打架；所以这里只给姿势 + 取景 + 视角，场景交给背景池。
+**为什么基本不写场景**：随机台字段顺序是 quality → artist → people → character → clothing → pose → background → expression，
+姿势正文里带完整场景会和背景字段打架；所以这里以姿势 + 取景 + 视角为主，场景交给背景池。少量条目带有服装穿脱、道具或状态标签，与服装池等叠加使用时请留意。
 
 ## 分级与配合
 
-| 级别 | 安全标记 | 写法 | 质量前缀建议 |
+| 级别 | 安全标记 | 写法 | 质量前缀建议（以模型推荐为准） |
 | --- | --- | --- | --- |
 | 1级 全年齢 | safe | 日常姿态，肩/腰/腿部线条，无暴露 | 默认串（含 safe）直接用 |
 | 2级 R-15 | sensitive | 露肩/露背/露腰、衣物半褪、俯仰视角，不裸露 | 默认串，safe 可保留或换 sensitive |
-| 3级 R-18(軟派) | nsfw | 裸体展示、M字腿、四肢着地、臀背曲线，无行为 | 把 safe 换成 nsfw |
+| 3级 R-18(軟派) | nsfw | 裸体展示、M字腿、四肢着地、臀背曲线，无行为过程 | 把 safe 换成 nsfw |
 | 4级 R-18 | explicit | 单人自慰、传教士/后入/骑乘/站立/口交等体位，用标签表达 | 把 safe 换成 explicit |
 | 5级 R-18(硬派) | explicit | 两男一女、两女一男、多人、复杂体位、绳缚/吊缚/束具 | 把 safe 换成 explicit |
 
-**边界**：角色一律按成年构图；不含未成年指向标签、不含器官/体液/血腥描写；4-5 级只用体位与人数标签，不写行为过程。
+**边界**：角色一律为虚构成年人，不指向真实人物；不含未成年指向标签、性器官/体液/血腥描写；4-5 级以人数、体位和性行为类别标签表达，不写过程叙述。
 
 ## 视角覆盖（全库，按主视角统计）
 
@@ -113,12 +113,13 @@
 
 ## 已做的质量校验
 
-1. 634 条全部用项目代码 `CustomPromptStore.preview_import` + `commit_import` 在临时库演练：new=634、error=0。
-2. 每个标签都对本地标签库核过存在性，并按 Danbooru 规范名去空格写成标签。
-3. 同一姿势 + 同一视角在全库唯一，prompt 全库不重复；产包时标题与既有 1939 条姿势池、当时的内置条目均不重名。
-4. 每条 6–12 个标签，长度 ≤320 字符，无重叠标签段。
-5. 禁词扫描通过：无 detail/detailed/lighting/colors 这类空泛画质词，无 skin glow 类皮肤泛光词，无脸型限制词；作为姿势名的 `indian style` 为正常保留。
-6. 视角均衡：每级至少 11 种视角，单一视角占比 ≤27%；不为了凑数使用冷门标签（标签库出现数低于 800 的只在姿势确有名称时保留，如 amazon position / suspended congress）。
+1. 634 条全部用项目代码 `CustomPromptStore.preview_import` + `commit_import` 在独立临时库演练：new=634、error=0。
+2. 全部标签均已对照产包时的 Danbooru 标签库命中（标签库保留下划线写法，prompt 中转为空格分隔），繁体和别名写法已统一为规范名。
+3. `title` 与 `prompt` 全库唯一；产包时标题与既有 1939 条姿势池、当时的内置条目均不重名。
+4. 每条包含 7–10 个 prompt 标签，`traits` 为 3–7 个（含 `tierN`），prompt 长度 58–113 字符。
+5. 少量条目同时带语义包含标签（如 `standing` 与 `standing sex`、`from behind` 与 `sex from behind`），按实际语义保留。
+6. 不含 `masterpiece`、`best quality` 等质量词，不含打光或完整场景背景标签；`indian style` 作为姿势名保留。
+7. 视角按主视角统计，每级至少 11 种、单一主视角占比 ≤27%；按产包时本地标签库统计，197 个姿势标签全部命中，最低出现数为 1324（`figure four sitting`）。
 
 ## 不建议的用法
 
